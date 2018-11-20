@@ -20,3 +20,6 @@ C'est le dernier numéro qui est mis a jour avec chaque correction de bugs
 ![](https://i.imgur.com/3z68o01.png)
 ### comparez la cle avec celle qui est dans le site de téléchargement
 
+# Comment regarder la version d'un logiciel
+![](https://i.imgur.com/cvem92l.png)
+
